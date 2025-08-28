@@ -1,0 +1,146 @@
+@font-face {
+  font-family: 'Anton';
+  src: url('https://fonts.gstatic.com/s/anton/v19/1Ptgg87LROyAm3Kz-c8Qaw.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Pacifico';
+  src: url('https://fonts.gstatic.com/s/pacifico/v21/FwZY7-Qmy14u9lezJ-6BOuXL8mA.ttf') format('truetype');
+  font-display: swap;
+}
+
+/* Kleurenpalet geïnspireerd op Sjakie’s huisstijl */
+:root {
+  --orange: #ff6b00;
+  --turquoise: #00a9ce;
+  --hot-pink: #ff0066;
+  --lemon: #ffed00;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #ffffff;
+  color: #222222;
+}
+
+/* header */
+.header {
+  background: #ffffff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav .logo {
+  font-family: 'Anton', sans-serif;
+  font-size: 1.5rem;
+  color: var(--orange);
+  text-decoration: none;
+}
+
+.nav .links a {
+  margin-left: 1rem;
+  font-weight: bold;
+  color: var(--orange);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nav .links a:hover {
+  color: var(--turquoise);
+}
+
+/* hero sectie */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+  background: linear-gradient(45deg, var(--orange), var(--turquoise), var(--hot-pink), var(--lemon));
+  overflow: hidden;
+}
+
+.hero img {
+  max-height: 100%;
+  max-width: 90%;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+  border-radius: 0.5rem;
+}
+
+/* intro content */
+.intro {
+  padding: 2rem;
+  text-align: center;
+}
+
+.intro h1 {
+  font-family: 'Anton', sans-serif;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  color: var(--orange);
+}
+
+.intro p {
+  max-width: 600px;
+  margin: 0 auto 1rem;
+  line-height: 1.5;
+}
+
+/* knoppen */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background: var(--orange);
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 0.25rem;
+  font-weight: bold;
+  transition: background 0.2s ease;
+}
+
+.btn:hover {
+  background: var(--turquoise);
+}
+
+/* kaarten & grids voor tools en andere pagina’s */
+.cards {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 0.5rem;
+  padding: 1.25rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+  font-family: 'Anton', sans-serif;
+  margin-top: 0;
+  color: var(--orange);
+}
+
+.card p {
+  line-height: 1.4;
+  margin-bottom: 0;
+}
+
+/* footer */
+.footer {
+  padding: 1rem;
+  text-align: center;
+  background: #f7f7f7;
+  color: #666666;
+  font-size: 0.875rem;
+}
